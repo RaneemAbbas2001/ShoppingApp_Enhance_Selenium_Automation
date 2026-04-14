@@ -17,7 +17,6 @@ public class Builder {
     public static RequestSpecification getUserManagementRequestSpecification(Map<String, ?> formParams) {
         return  new RequestSpecBuilder().setBaseUri(baseURI)
                 .setContentType(ContentType.URLENC)
-                .addFormParams(formParams)
-                .build();
+                .addFormParams(formParams).build();
     }
 }
