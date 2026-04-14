@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","2819","loginToAccount","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","loginToAccount"
+"","3591","addProductToCart","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","addProductToCart"
+"","3877","paymentTest","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","paymentTest"
+"","1180","deleteAccountAsPostCondition","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","deleteAccountAsPostCondition"
+"","8474","registerNewAccount","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","registerNewAccount"
+"","2274","checkout","Automation Exercise","2026-02-23","passed","2026-02-23","com.automationexercise.tests.ui.PaymentTest","TAF","com.automationexercise.tests.ui.PaymentTest","checkout"

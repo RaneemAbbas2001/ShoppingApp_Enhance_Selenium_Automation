@@ -1,0 +1,1327 @@
+[INFO] - [14-01-2026 11:44:42] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 11:45:57] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 11:53:33] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 11:54:37] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 11:57:10] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 12:00:42] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 22:40:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 22:46:42] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties loaded successfully. Total keys: 92
+[INFO] - [14-01-2026 22:46:42] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [14-01-2026 22:46:42] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [14-01-2026 22:48:07] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties loaded successfully. Total keys: 92
+[INFO] - [14-01-2026 22:48:07] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [14-01-2026 22:48:07] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [14-01-2026 22:53:06] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 22:54:33] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 22:57:09] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[ERROR] - [14-01-2026 22:57:56] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Property key 'user.dir' not found!
+[INFO] - [14-01-2026 23:18:06] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 23:22:32] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [14-01-2026 23:28:03] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [15-01-2026 00:45:50] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [15-01-2026 10:31:00] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [05-02-2026 10:27:04] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [05-02-2026 10:29:11] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [05-02-2026 10:34:54] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [05-02-2026 10:38:32] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: null
+[INFO] - [05-02-2026 10:43:09] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 10:43:09] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Edge
+[INFO] - [05-02-2026 10:43:09] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: EDGE
+[INFO] - [05-02-2026 10:43:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 10:44:31] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 10:44:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 10:44:31] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 10:44:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 10:55:39] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 10:55:39] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 10:55:39] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 10:55:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 10:59:24] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 10:59:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 10:59:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 10:59:27] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 11:26:54] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 11:26:54] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 11:26:54] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 11:26:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 15:06:24] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 15:06:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 15:06:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 15:06:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 15:06:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [05-02-2026 15:11:03] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 15:11:03] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 15:11:03] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 15:11:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 15:11:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [05-02-2026 15:11:08] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [05-02-2026 15:11:08] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770297068417@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [05-02-2026 15:11:08] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [05-02-2026 15:11:09] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //input [@value='Mr']
+[INFO] - [05-02-2026 15:11:09] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.id: password
+[INFO] - [05-02-2026 15:11:09] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '1' from dropdown: By.id: days
+[INFO] - [05-02-2026 15:11:09] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'January' from dropdown: By.id: months
+[INFO] - [05-02-2026 15:11:10] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '2000' from dropdown: By.id: years
+[INFO] - [05-02-2026 15:11:10] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: newsletter
+[INFO] - [05-02-2026 15:11:10] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: optin
+[INFO] - [05-02-2026 15:11:11] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Firstnameinto element:By.id: first_name
+[INFO] - [05-02-2026 15:11:11] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Lastnameinto element:By.id: last_name
+[INFO] - [05-02-2026 15:11:11] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Companyinto element:By.id: company
+[INFO] - [05-02-2026 15:11:11] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address1into element:By.id: address1
+[INFO] - [05-02-2026 15:11:11] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address2into element:By.id: address2
+[INFO] - [05-02-2026 15:11:12] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'India' from dropdown: By.id: country
+[INFO] - [05-02-2026 15:11:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Stateinto element:By.id: state
+[INFO] - [05-02-2026 15:11:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Cityinto element:By.id: city
+[INFO] - [05-02-2026 15:11:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12345into element:By.id: zipcode
+[INFO] - [05-02-2026 15:11:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890into element:By.id: mobile_number
+[INFO] - [05-02-2026 15:11:13] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [05-02-2026 15:17:35] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [05-02-2026 15:17:35] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [05-02-2026 15:17:35] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [05-02-2026 15:17:38] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [05-02-2026 15:17:39] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [05-02-2026 15:17:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [05-02-2026 15:17:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770297459615@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [05-02-2026 15:17:40] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [05-02-2026 15:17:40] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //input [@value='Mr']
+[INFO] - [05-02-2026 15:17:40] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.id: password
+[INFO] - [05-02-2026 15:17:40] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '1' from dropdown: By.id: days
+[INFO] - [05-02-2026 15:17:40] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'January' from dropdown: By.id: months
+[INFO] - [05-02-2026 15:17:41] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '2000' from dropdown: By.id: years
+[INFO] - [05-02-2026 15:17:41] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: newsletter
+[INFO] - [05-02-2026 15:17:41] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: optin
+[INFO] - [05-02-2026 15:17:41] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Firstnameinto element:By.id: first_name
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Lastnameinto element:By.id: last_name
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Companyinto element:By.id: company
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address1into element:By.id: address1
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address2into element:By.id: address2
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'India' from dropdown: By.id: country
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Stateinto element:By.id: state
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Cityinto element:By.id: city
+[INFO] - [05-02-2026 15:17:42] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12345into element:By.id: zipcode
+[INFO] - [05-02-2026 15:17:43] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890into element:By.id: mobile_number
+[INFO] - [05-02-2026 15:17:43] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [07-02-2026 19:23:43] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:23:43] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:23:43] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:23:50] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:23:56] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [07-02-2026 19:36:59] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:36:59] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:36:59] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:37:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:37:09] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [07-02-2026 19:37:12] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [07-02-2026 19:37:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [07-02-2026 19:37:12] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770485817921@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [07-02-2026 19:37:13] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [07-02-2026 19:37:13] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .signup-form p- Text: Email Address already exist!
+[INFO] - [07-02-2026 19:41:20] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:41:20] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:41:20] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:41:24] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:41:29] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [07-02-2026 19:41:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [07-02-2026 19:41:31] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [07-02-2026 19:41:32] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770486079157@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [07-02-2026 19:41:32] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [07-02-2026 19:41:32] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .signup-form p- Text: Email Address already exist!
+[INFO] - [07-02-2026 19:42:40] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:42:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:42:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:42:48] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:42:48] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [07-02-2026 19:42:49] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [07-02-2026 19:42:49] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770486159648@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [07-02-2026 19:42:49] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [07-02-2026 19:42:49] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //input [@value='Mr']
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.id: password
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '1' from dropdown: By.id: days
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'January' from dropdown: By.id: months
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value '2000' from dropdown: By.id: years
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: newsletter
+[INFO] - [07-02-2026 19:42:50] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: optin
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Firstnameinto element:By.id: first_name
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Lastnameinto element:By.id: last_name
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Companyinto element:By.id: company
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address1into element:By.id: address1
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Address2into element:By.id: address2
+[INFO] - [07-02-2026 19:42:51] [main] [com.automationexercise.utils.actions.ElementActions] - Selected value 'India' from dropdown: By.id: country
+[INFO] - [07-02-2026 19:42:52] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Stateinto element:By.id: state
+[INFO] - [07-02-2026 19:42:52] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Cityinto element:By.id: city
+[INFO] - [07-02-2026 19:42:52] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12345into element:By.id: zipcode
+[INFO] - [07-02-2026 19:42:52] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890into element:By.id: mobile_number
+[INFO] - [07-02-2026 19:42:53] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="create-account"]
+[INFO] - [07-02-2026 19:43:04] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:43:04] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:43:04] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:43:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:43:13] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [07-02-2026 19:43:15] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [07-02-2026 19:43:15] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [07-02-2026 19:43:15] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770486183075@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [07-02-2026 19:43:15] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [07-02-2026 19:43:16] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .signup-form p- Text: Email Address already exist!
+[INFO] - [07-02-2026 19:48:26] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [07-02-2026 19:48:26] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [07-02-2026 19:48:26] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [07-02-2026 19:48:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [07-02-2026 19:48:36] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [07-02-2026 19:48:37] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [07-02-2026 19:48:38] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [07-02-2026 19:48:38] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770486505574@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [07-02-2026 19:48:38] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [07-02-2026 19:48:38] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .signup-form p- Text: Email Address already exist!
+[INFO] - [08-02-2026 22:20:28] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 22:20:28] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 22:20:28] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 22:20:36] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 22:20:43] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 22:20:45] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 22:20:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation_Testinto element:By.cssSelector: [data-qa="signup-name"]
+[INFO] - [08-02-2026 22:20:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770582027501@gmail.cominto element:By.cssSelector: [data-qa="signup-email"]
+[INFO] - [08-02-2026 22:20:46] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="signup-button"]
+[INFO] - [08-02-2026 22:20:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .signup-form p- Text: Email Address already exist!
+[INFO] - [08-02-2026 22:45:40] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 22:45:40] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 22:45:40] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 22:45:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 22:45:51] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 22:45:53] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 22:45:53] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770583539895@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 22:45:53] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 22:45:54] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 22:45:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b- Text: Automation_Test
+[INFO] - [08-02-2026 22:45:54] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_Test
+[INFO] - [08-02-2026 22:45:55] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:10:12] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:10:12] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:10:12] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:10:16] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:10:24] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:10:25] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:10:26] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770585011520@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:10:26] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:10:27] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:10:27] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b- Text: Automation_Test
+[INFO] - [08-02-2026 23:10:27] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_Test
+[INFO] - [08-02-2026 23:10:29] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:19:34] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:19:34] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:19:34] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:19:37] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:19:44] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:19:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:19:46] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770585573021@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:19:47] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:19:47] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:19:48] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b- Text: Automation_Test
+[INFO] - [08-02-2026 23:19:48] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_Test
+[INFO] - [08-02-2026 23:19:49] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:32:32] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:32:32] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:32:32] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:32:38] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:32:44] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:32:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:32:46] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770586351278@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:32:46] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:32:47] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:32:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b- Text: Automation_Test
+[INFO] - [08-02-2026 23:32:47] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_Test
+[INFO] - [08-02-2026 23:32:50] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:34:53] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:34:53] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:34:53] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:34:56] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:35:02] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:35:03] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:35:04] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:35:04] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:35:04] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:35:20] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:35:20] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:35:22] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:35:23] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 400, "message": "Email already exists!"}</body>
+</html>
+[INFO] - [08-02-2026 23:35:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:35:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:35:27] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:35:28] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 400, "message": "Email already exists!"}</body>
+</html>
+[INFO] - [08-02-2026 23:36:24] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:36:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:36:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:36:28] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:36:36] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:36:38] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:36:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770586583145@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:36:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:36:41] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:36:41] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b- Text: Automation_Test
+[INFO] - [08-02-2026 23:36:41] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_Test
+[INFO] - [08-02-2026 23:36:44] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:36:59] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:36:59] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:36:59] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:37:04] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:37:11] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:37:14] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:37:14] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:37:14] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:37:15] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:44:28] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:44:28] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:44:28] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:44:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:44:37] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:44:39] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:44:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:44:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:44:40] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:50:14] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:50:14] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:50:14] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:50:18] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:50:25] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:50:27] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:50:27] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770587413473@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:50:27] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rd1770587413473into element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:50:27] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:50:28] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .login-form  p- Text: Your email or password is incorrect!
+[INFO] - [08-02-2026 23:50:28] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [08-02-2026 23:51:46] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:51:46] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:51:46] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:51:51] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:51:57] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:51:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:51:59] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:51:59] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:52:00] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:54:08] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:54:08] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:54:08] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:54:12] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:54:21] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:54:23] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:54:23] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:54:24] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:54:26] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [08-02-2026 23:58:12] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [08-02-2026 23:58:12] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [08-02-2026 23:58:12] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [08-02-2026 23:58:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [08-02-2026 23:58:23] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [08-02-2026 23:58:25] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [08-02-2026 23:58:25] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [08-02-2026 23:58:25] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [08-02-2026 23:58:26] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:03:08] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [09-02-2026 00:03:08] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [09-02-2026 00:03:08] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [09-02-2026 00:03:12] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [09-02-2026 00:03:18] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [09-02-2026 00:03:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [09-02-2026 00:03:20] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [09-02-2026 00:03:20] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [09-02-2026 00:03:21] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:05:19] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [09-02-2026 00:05:19] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [09-02-2026 00:05:19] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [09-02-2026 00:05:23] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [09-02-2026 00:05:29] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [09-02-2026 00:05:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [09-02-2026 00:05:31] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [09-02-2026 00:05:31] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [09-02-2026 00:05:32] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:10:39] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [09-02-2026 00:10:39] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [09-02-2026 00:10:39] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [09-02-2026 00:10:43] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [09-02-2026 00:10:49] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [09-02-2026 00:10:51] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [09-02-2026 00:10:51] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [09-02-2026 00:10:52] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [09-02-2026 00:10:53] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:16:15] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [09-02-2026 00:16:15] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [09-02-2026 00:16:15] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [09-02-2026 00:16:21] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [09-02-2026 00:16:29] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [09-02-2026 00:16:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [09-02-2026 00:16:31] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [09-02-2026 00:16:31] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [09-02-2026 00:16:31] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:18:13] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [09-02-2026 00:18:13] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [09-02-2026 00:18:13] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [09-02-2026 00:18:17] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [09-02-2026 00:18:23] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [09-02-2026 00:18:25] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/login
+[INFO] - [09-02-2026 00:18:26] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1770589092212@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [09-02-2026 00:18:26] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rd1770589092212into element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [09-02-2026 00:18:26] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [09-02-2026 00:18:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //*[@id="form"]/div/div/div[1]/div/form/p- Text: Your email or password is incorrect!
+[INFO] - [09-02-2026 00:18:27] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 12:41:21] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 12:41:21] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 12:41:22] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 12:41:36] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries downloaded and extracted.
+[INFO] - [12-02-2026 12:41:36] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 12:41:36] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 12:41:36] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 12:41:45] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 12:41:46] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case searchForProductWithoutLogin started
+[INFO] - [12-02-2026 12:41:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 12:41:47] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Blue Topinto element:By.id: search_product
+[INFO] - [12-02-2026 12:41:47] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (466, 453)
+[INFO] - [12-02-2026 12:41:47] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (466, 453)
+[INFO] - [12-02-2026 12:41:48] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: submit_search
+[INFO] - [12-02-2026 12:41:48] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top']
+[INFO] - [12-02-2026 12:42:04] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 12:42:04] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case searchForProductWithoutLogin failed
+[ERROR] - [12-02-2026 12:42:04] [main] [com.automationexercise.utils.report.AllureReportGenerator] - Error copying history files Directory 'C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\full-report\history' does not exist.
+[INFO] - [12-02-2026 12:42:18] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_12-42-18.html".
+[INFO] - [12-02-2026 12:42:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 12:45:38] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 12:45:38] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 12:45:39] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 12:45:41] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 12:45:41] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 12:45:41] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 12:45:41] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 12:45:46] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 12:45:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case searchForProductWithoutLogin started
+[INFO] - [12-02-2026 12:45:48] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 12:45:49] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Blue Topinto element:By.id: search_product
+[INFO] - [12-02-2026 12:45:49] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (466, 453)
+[INFO] - [12-02-2026 12:45:49] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (466, 453)
+[INFO] - [12-02-2026 12:45:49] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: submit_search
+[INFO] - [12-02-2026 12:45:49] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top']
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top'] - Text: 
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top'] - Text: Blue Top
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top']
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //div[@class='overlay-content'] /p[.='Blue Top'] //preceding-sibling::h2 - Text: Rs. 500
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.pages.ProductsPage] - Validating product details for: Blue Top  with price: Rs. 500
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 12:45:50] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case searchForProductWithoutLogin passed
+[INFO] - [12-02-2026 12:45:59] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_12-45-59.html".
+[INFO] - [12-02-2026 12:46:00] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 12:46:29] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 12:46:29] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 12:46:31] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 12:46:31] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 12:46:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 12:46:31] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 12:46:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 12:46:36] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin started
+[INFO] - [12-02-2026 12:46:37] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 12:46:37] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 12:46:37] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 673)
+[INFO] - [12-02-2026 12:46:37] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 673)
+[INFO] - [12-02-2026 12:46:39] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:39] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:40] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:40] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:41] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:41] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:42] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:43] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:44] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:44] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:45] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:45] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:46] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:46] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:48] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:48] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:49] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:49] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:50] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:50] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:52] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:52] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:46:53] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 12:46:53] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin failed
+[INFO] - [12-02-2026 12:47:02] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_12-47-02.html".
+[INFO] - [12-02-2026 12:47:02] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 12:48:34] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 12:48:34] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 12:48:37] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 12:48:37] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 12:48:37] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 12:48:37] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 12:48:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 12:48:41] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin started
+[INFO] - [12-02-2026 12:48:42] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 12:48:42] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 12:48:42] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 673)
+[INFO] - [12-02-2026 12:48:43] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 673)
+[INFO] - [12-02-2026 12:48:44] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:44] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:48] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:48] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:49] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:49] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:50] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:50] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:52] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:52] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:53] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:53] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:54] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:54] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:55] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:55] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:57] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:57] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (728, 884)
+[INFO] - [12-02-2026 12:48:58] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 12:48:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin failed
+[INFO] - [12-02-2026 12:49:08] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_12-49-08.html".
+[INFO] - [12-02-2026 12:49:08] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 12:55:25] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 12:55:25] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 12:55:27] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 12:55:27] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 12:55:27] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 12:55:27] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 12:55:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 12:55:31] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin started
+[INFO] - [12-02-2026 12:55:31] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 12:55:32] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 12:55:32] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:32] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:33] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:33] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:34] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:34] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:36] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:36] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:37] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:37] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:38] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:38] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:40] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:40] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:41] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:41] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:42] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:42] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:43] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:43] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:45] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:45] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:46] [main] [com.automationexercise.utils.actions.ElementActions] - initialLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:46] [main] [com.automationexercise.utils.actions.ElementActions] - finalLocation: (727, 884)
+[INFO] - [12-02-2026 12:55:48] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 12:55:48] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin failed
+[INFO] - [12-02-2026 12:55:58] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_12-55-58.html".
+[INFO] - [12-02-2026 12:55:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 13:01:28] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 13:01:28] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 13:01:29] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 13:01:29] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 13:01:30] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 13:01:30] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 13:01:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 13:01:31] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 13:01:34] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 13:01:34] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin started
+[INFO] - [12-02-2026 13:01:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 13:01:35] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 13:01:37] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 13:01:37] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 13:01:37] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 13:01:37] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 13:01:37] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCartWithoutLogin passed
+[INFO] - [12-02-2026 13:01:43] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_01-01-43.html".
+[INFO] - [12-02-2026 13:01:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 13:39:08] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 13:39:08] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 13:39:10] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 13:39:10] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 13:39:10] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 13:39:10] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 13:39:13] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 13:39:14] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsTCWithoutLogin started
+[INFO] - [12-02-2026 13:39:14] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //p[.='Blue Top'] //following::div[@class='choose'][1]
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .product-information > h2 - Text: Blue Top
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .product-information > span > span - Text: Rs. 500
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name: Blue Top actual price: Rs. 500
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 13:39:15] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsTCWithoutLogin passed
+[INFO] - [12-02-2026 13:39:22] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_01-39-22.html".
+[INFO] - [12-02-2026 13:39:22] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 13:41:14] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 13:41:14] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 13:41:16] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 13:41:16] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 13:41:16] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 13:41:16] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 13:41:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 13:41:20] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyReviewMessageTCWithoutLogin started
+[INFO] - [12-02-2026 13:41:21] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 13:41:22] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //p[.='Blue Top'] //following::div[@class='choose'][1]
+[INFO] - [12-02-2026 13:41:22] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation Testerinto element:By.id: name
+[INFO] - [12-02-2026 13:41:22] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtester@gmail.cominto element:By.id: email
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Great product!into element:By.id: review
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: button-review
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: #review-section span - Text: Thank you for your review.
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.pages.ProductDetailsPage] - actual msg: Thank you for your review.
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.media.ScreenshotManager] - Capturing Screenshot Succeeded
+[INFO] - [12-02-2026 13:41:23] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyReviewMessageTCWithoutLogin passed
+[INFO] - [12-02-2026 13:41:30] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_01-41-30.html".
+[INFO] - [12-02-2026 13:41:31] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 13:58:08] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 13:58:08] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 13:58:11] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 13:58:11] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 13:58:11] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 13:58:11] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 13:58:34] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 13:58:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsTCWithoutLogin started
+[INFO] - [12-02-2026 13:58:36] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 13:58:39] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //p[.='Blue Top'] //following::div[@class='choose'][1]
+[INFO] - [12-02-2026 13:58:39] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .product-information > h2 - Text: Blue Top
+[INFO] - [12-02-2026 13:58:39] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .product-information > span > span - Text: Rs. 500
+[INFO] - [12-02-2026 13:58:39] [main] [com.automationexercise.pages.ProductDetailsPage] - actual product name: Blue Top actual price: Rs. 500
+[INFO] - [12-02-2026 13:58:39] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsTCWithoutLogin passed
+[INFO] - [12-02-2026 13:58:47] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_01-58-47.html".
+[INFO] - [12-02-2026 13:58:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 15:04:24] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 15:04:24] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 15:04:26] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 15:04:26] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 15:04:26] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 15:04:26] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 15:04:33] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 15:04:33] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsOnCartWithoutLogin started
+[INFO] - [12-02-2026 15:04:34] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 15:04:34] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 15:04:35] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 15:04:36] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 15:04:36] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 15:04:37] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case verifyProductDetailsOnCartWithoutLogin passed
+[INFO] - [12-02-2026 15:04:43] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_03-04-43.html".
+[INFO] - [12-02-2026 15:04:43] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 15:50:22] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 15:50:22] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 15:50:24] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 15:50:24] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 15:50:24] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 15:50:24] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 15:50:28] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 15:50:28] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 15:50:33] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 15:50:34] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount failed
+[WARN] - [12-02-2026 15:50:35] [main] [com.automationexercise.drivers.GUIDriver] - Attempted to quit driver but no driver was initialized for this thread.
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart skipped
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 15:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout skipped
+[INFO] - [12-02-2026 15:50:42] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_03-50-42.html".
+[INFO] - [12-02-2026 15:50:42] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 15:52:53] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 15:52:53] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 15:52:55] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 15:52:55] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 15:52:55] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 15:52:55] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 15:52:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigate to URL: https://automationexercise.com
+[INFO] - [12-02-2026 15:52:59] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 15:53:04] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 15:53:06] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount failed
+[WARN] - [12-02-2026 15:53:07] [main] [com.automationexercise.drivers.GUIDriver] - Attempted to quit driver but no driver was initialized for this thread.
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart skipped
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 15:53:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout skipped
+[INFO] - [12-02-2026 15:53:16] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_03-53-16.html".
+[INFO] - [12-02-2026 15:53:17] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 15:57:28] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 15:57:28] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 15:57:30] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 15:57:30] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 15:57:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 15:57:31] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 15:57:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 15:57:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 15:57:42] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 15:57:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount failed
+[WARN] - [12-02-2026 15:57:47] [main] [com.automationexercise.drivers.GUIDriver] - Attempted to quit driver but no driver was initialized for this thread.
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart skipped
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 15:57:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout skipped
+[INFO] - [12-02-2026 15:57:58] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_03-57-58.html".
+[INFO] - [12-02-2026 15:57:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 15:59:42] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 15:59:42] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 15:59:45] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 15:59:45] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 15:59:45] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 15:59:45] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 15:59:49] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 15:59:49] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 15:59:56] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 15:59:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 15:59:59] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 15:59:59] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 16:00:00] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770904781134@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 16:00:01] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 16:00:02] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 16:00:03] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 16:00:03] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 16:00:03] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 16:00:03] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 16:00:04] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 16:00:05] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 16:00:06] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 16:00:08] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 16:00:08] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 16:00:09] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 16:00:11] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 16:00:11] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:00:12] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:00:13] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:00:13] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:00:13] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:00:13] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 16:00:22] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_04-00-22.html".
+[INFO] - [12-02-2026 16:00:22] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 16:27:29] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 16:27:29] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 16:27:31] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 16:27:31] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 16:27:31] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 16:27:31] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 16:27:37] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 16:27:37] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 16:27:42] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 16:27:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 16:27:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 16:27:45] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 16:27:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770906448335@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 16:27:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 16:27:46] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 16:27:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 16:27:46] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 16:27:46] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 16:27:46] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 16:27:47] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 16:27:47] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 16:27:48] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 16:27:49] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 16:27:49] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 16:27:51] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:27:53] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 16:27:54] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest started
+[INFO] - [12-02-2026 16:27:55] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Place Order']
+[INFO] - [12-02-2026 16:27:55] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation Cardinto element:By.name: name_on_card
+[INFO] - [12-02-2026 16:27:55] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890123456into element:By.name: card_number
+[INFO] - [12-02-2026 16:27:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 123into element:By.name: cvc
+[INFO] - [12-02-2026 16:27:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12into element:By.name: expiry_month
+[INFO] - [12-02-2026 16:27:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 2036into element:By.name: expiry_year
+[INFO] - [12-02-2026 16:27:57] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: submit
+[INFO] - [12-02-2026 16:27:58] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: h2 > b - Text: ORDER PLACED!
+[INFO] - [12-02-2026 16:27:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest passed
+[INFO] - [12-02-2026 16:28:07] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_04-28-07.html".
+[INFO] - [12-02-2026 16:28:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 16:37:58] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 16:37:58] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 16:38:00] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 16:38:00] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 16:38:00] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 16:38:00] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 16:38:07] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 16:38:07] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 16:38:15] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 16:38:17] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 16:38:17] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 16:38:18] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 16:38:18] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770907077215@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 16:38:18] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 16:38:18] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 16:38:19] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 16:38:19] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 16:38:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 16:38:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 16:38:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 16:38:20] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 16:38:22] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 16:38:22] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 16:38:22] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 16:38:24] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 16:38:25] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:38:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:38:27] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:38:27] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:38:27] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 16:38:39] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_04-38-39.html".
+[INFO] - [12-02-2026 16:38:39] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 16:48:19] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 16:48:19] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 16:48:21] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 16:48:21] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 16:48:21] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 16:48:21] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 16:48:28] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 16:48:28] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 16:48:36] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 16:48:38] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 16:48:38] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 16:48:39] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 16:48:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770907698320@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 16:48:39] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 16:48:40] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 16:48:40] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 16:48:40] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 16:48:40] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 16:48:40] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 16:48:41] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 16:48:41] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 16:48:42] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 16:48:43] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 16:48:43] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 16:48:44] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 16:48:45] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:48:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 16:48:47] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case deleteAccountAsPostCondition started
+[INFO] - [12-02-2026 16:48:48] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [12-02-2026 16:48:48] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case deleteAccountAsPostCondition passed
+[INFO] - [12-02-2026 16:48:54] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_04-48-54.html".
+[INFO] - [12-02-2026 16:48:54] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 16:50:25] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 16:50:25] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 16:50:27] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 16:50:27] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 16:50:27] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 16:50:27] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 16:50:35] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 16:50:35] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 16:50:42] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 16:50:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 16:50:44] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 16:50:44] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 16:50:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770907824566@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 16:50:45] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 16:50:46] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 16:50:46] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 16:50:46] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 16:50:46] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 16:50:46] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 16:50:47] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 16:50:47] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 16:50:48] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 16:50:49] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 16:50:49] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 16:50:51] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 16:50:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest started
+[INFO] - [12-02-2026 16:50:55] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Place Order']
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation Cardinto element:By.name: name_on_card
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890123456into element:By.name: card_number
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 123into element:By.name: cvc
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12into element:By.name: expiry_month
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 2036into element:By.name: expiry_year
+[INFO] - [12-02-2026 16:50:56] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: submit
+[INFO] - [12-02-2026 16:50:59] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: h2 > b - Text: ORDER PLACED!
+[INFO] - [12-02-2026 16:50:59] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest passed
+[INFO] - [12-02-2026 16:50:59] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case deleteAccountAsPostCondition started
+[INFO] - [12-02-2026 16:50:59] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [12-02-2026 16:50:59] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case deleteAccountAsPostCondition passed
+[INFO] - [12-02-2026 16:51:06] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_04-51-06.html".
+[INFO] - [12-02-2026 16:51:06] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 17:03:12] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 17:03:12] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 17:03:14] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 17:03:14] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 17:03:14] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerTest started
+[INFO] - [12-02-2026 17:03:18] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 17:03:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerTest passed
+[INFO] - [12-02-2026 17:03:24] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_05-03-24.html".
+[INFO] - [12-02-2026 17:03:25] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [12-02-2026 17:25:05] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [12-02-2026 17:25:05] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [12-02-2026 17:25:06] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [12-02-2026 17:25:06] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [12-02-2026 17:25:07] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [12-02-2026 17:25:07] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [12-02-2026 17:25:11] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [12-02-2026 17:25:11] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [12-02-2026 17:25:17] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [12-02-2026 17:25:18] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [12-02-2026 17:25:19] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [12-02-2026 17:25:19] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [12-02-2026 17:25:19] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1770909904053@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [12-02-2026 17:25:19] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [12-02-2026 17:25:20] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [12-02-2026 17:25:20] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [12-02-2026 17:25:20] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [12-02-2026 17:25:20] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [12-02-2026 17:25:20] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [12-02-2026 17:25:21] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [12-02-2026 17:25:21] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [12-02-2026 17:25:21] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [12-02-2026 17:25:23] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [12-02-2026 17:25:23] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart passed
+[INFO] - [12-02-2026 17:25:24] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout started
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Proceed To Checkout']
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_firstname address_lastname'] - Text: Mr. Automation_Firstname Automation_Lastname
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][1] - Text: Automation_Company
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_delivery'] /li[@class='address_address1 address_address2'][2] - Text: Automation_Address1
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_address1 address_address2'][3] - Text: Automation_Address2
+[INFO] - [12-02-2026 17:25:26] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_city address_state_name address_postcode'] - Text: 12345 Automation_City Automation_State
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_country_name'] - Text: India
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //ul[@id='address_invoice'] /li[@class='address_phone'] - Text: 1234567890
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case checkout passed
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest started
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Place Order']
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: Automation Cardinto element:By.name: name_on_card
+[INFO] - [12-02-2026 17:25:27] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 1234567890123456into element:By.name: card_number
+[INFO] - [12-02-2026 17:25:28] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 123into element:By.name: cvc
+[INFO] - [12-02-2026 17:25:28] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 12into element:By.name: expiry_month
+[INFO] - [12-02-2026 17:25:28] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: 2036into element:By.name: expiry_year
+[INFO] - [12-02-2026 17:25:28] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.id: submit
+[INFO] - [12-02-2026 17:25:30] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: h2 > b - Text: ORDER PLACED!
+[INFO] - [12-02-2026 17:25:30] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case paymentTest passed
+[INFO] - [12-02-2026 17:25:30] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case downloadInvoice started
+[INFO] - [12-02-2026 17:25:31] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //a[.='Download Invoice']
+[INFO] - [12-02-2026 17:25:31] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case downloadInvoice passed
+[INFO] - [12-02-2026 17:25:38] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-12_05-25-38.html".
+[INFO] - [12-02-2026 17:25:38] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [23-02-2026 13:51:53] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [23-02-2026 13:51:53] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [23-02-2026 13:52:08] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries downloaded and extracted.
+[INFO] - [23-02-2026 13:52:08] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [23-02-2026 13:52:09] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [23-02-2026 13:52:09] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [23-02-2026 13:52:42] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [23-02-2026 13:52:42] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case inValidLoginUsingInvalidPasswordTC started
+[INFO] - [23-02-2026 13:52:50] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [23-02-2026 13:52:53] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [23-02-2026 13:52:53] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationtest_1771847510680@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [23-02-2026 13:52:53] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rd1771847510680into element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [23-02-2026 13:52:54] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [23-02-2026 13:52:54] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: //*[@id="form"]/div/div/div[1]/div/form/p - Text: Your email or password is incorrect!
+[INFO] - [23-02-2026 13:52:55] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 200, "message": "Account deleted!"}</body>
+</html>
+[INFO] - [23-02-2026 13:52:55] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case inValidLoginUsingInvalidPasswordTC passed
+[INFO] - [23-02-2026 13:53:09] [main] [com.automationexercise.FileUtils] - Target File Path: "C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\reports\index.html", file was renamed to "AllureReport_2026-02-23_01-53-09.html".
+[INFO] - [23-02-2026 13:53:10] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution Finished
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.utils.dataReader.PropertyReader] - Properties file(s) loaded successfully
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.listeners.TestNGListeners] - Test Execution started
+[ERROR] - [23-02-2026 13:54:04] [main] [com.automationexercise.FileUtils] - Failed to delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log Cannot delete file: C:\Users\Dell\IdeaProjects\New_Selenium_Task\TAF\test-output\Logs\logs.log
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.listeners.TestNGListeners] - Directories cleaned
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.FileUtils] - Directory created: test-output/screenshots/
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.FileUtils] - Directory created: test-output/recordings/
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.FileUtils] - Directory created: src/test/resources/downloads/
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.listeners.TestNGListeners] - Directories created
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.listeners.TestNGListeners] - Properties loaded
+[INFO] - [23-02-2026 13:54:04] [main] [com.automationexercise.utils.report.AllureEnvironmentManager] - Allure environment variables set.
+[INFO] - [23-02-2026 13:54:08] [main] [com.automationexercise.utils.report.AllureBinaryManager] - Allure binaries already exist.
+[INFO] - [23-02-2026 13:54:08] [main] [com.automationexercise.listeners.TestNGListeners] - Allure environment set
+[INFO] - [23-02-2026 13:54:08] [main] [com.automationexercise.drivers.GUIDriver] - Initializing GUIDriver with browser: Chrome
+[INFO] - [23-02-2026 13:54:08] [main] [com.automationexercise.drivers.GUIDriver] - Starting driver for browser: CHROME
+[INFO] - [23-02-2026 13:54:20] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com
+[INFO] - [23-02-2026 13:54:20] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount started
+[INFO] - [23-02-2026 13:54:27] [main] [com.automationexercise.apis.UserManagementAPI] - <html>
+  <body>{"responseCode": 201, "message": "User created!"}</body>
+</html>
+[INFO] - [23-02-2026 13:54:28] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case registerNewAccount passed
+[INFO] - [23-02-2026 13:54:29] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount started
+[INFO] - [23-02-2026 13:54:30] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/login
+[INFO] - [23-02-2026 13:54:30] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: automationcheckout_1771847643382@gmail.cominto element:By.cssSelector: [data-qa="login-email"]
+[INFO] - [23-02-2026 13:54:30] [main] [com.automationexercise.utils.actions.ElementActions] - Typed text: P@ssw0rdinto element:By.cssSelector: [data-qa="login-password"]
+[INFO] - [23-02-2026 13:54:31] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: [data-qa="login-button"]
+[INFO] - [23-02-2026 13:54:31] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.tagName: b - Text: Automation_checkout
+[INFO] - [23-02-2026 13:54:31] [main] [com.automationexercise.pages.components.NavigationBarComponent] - Verifying user label: Automation_checkout
+[INFO] - [23-02-2026 13:54:32] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case loginToAccount passed
+[INFO] - [23-02-2026 13:54:32] [main] [com.automationexercise.listeners.TestNGListeners] - Test Case addProductToCart started
+[INFO] - [23-02-2026 13:54:32] [main] [com.automationexercise.utils.actions.BrowserActions] - Navigated to URL: https://automationexercise.com/products
+[INFO] - [23-02-2026 13:54:32] [main] [com.automationexercise.utils.actions.ElementActions] - Hovered over element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt']
+[INFO] - [23-02-2026 13:54:33] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.xpath: //div[@class='productinfo text-center'] /p[.='Men Tshirt'] //following-sibling::a
+[INFO] - [23-02-2026 13:54:34] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.cssSelector: .modal-body > p - Text: Your product has been added to cart.
+[INFO] - [23-02-2026 13:54:34] [main] [com.automationexercise.pages.ProductsPage] - Validating item added label: Your product has been added to cart.
+[INFO] - [23-02-2026 13:54:35] [main] [com.automationexercise.utils.actions.ElementActions] - Clicked on element: By.cssSelector: p > [href="/view_cart"]
+[INFO] - [23-02-2026 13:54:35] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'])[1] - Text: Men Tshirt
+[INFO] - [23-02-2026 13:54:35] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_price'] /p)[1] - Text: Rs. 400
+[INFO] - [23-02-2026 13:54:35] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_quantity'] /button)[1] - Text: 1
+[INFO] - [23-02-2026 13:54:35] [main] [com.automationexercise.utils.actions.ElementActions] - Retrieved text from element: By.xpath: (//h4  /a[.='Men Tshirt'] //following::td[@class='cart_total'] /p)[1] - Text: Rs. 400
